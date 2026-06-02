@@ -5,7 +5,7 @@ const results = document.getElementById("results");
 
 let travelData = {};
 
-fetch("travel_recommendation_api.json")
+fetch("travel_recommendation.json")
     .then(response => response.json())
     .then(data => {
         travelData = data;
