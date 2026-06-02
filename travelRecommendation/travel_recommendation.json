@@ -1,0 +1,58 @@
+{
+    "countries": [
+      {
+        "name": "Australia",
+        "cities": [
+          {
+            "name": "Sydney, Australia",
+            "imageUrl": "sydney.jpg",
+            "description": "Una ciudad famosa por su ópera, playas y ambiente moderno."
+          },
+          {
+            "name": "Melbourne, Australia",
+            "imageUrl": "melbourne.jpg",
+            "description": "Ciudad conocida por su arte, cultura, comida y arquitectura."
+          }
+        ]
+      },
+      {
+        "name": "Japan",
+        "cities": [
+          {
+            "name": "Tokyo, Japan",
+            "imageUrl": "tokyo.jpg",
+            "description": "Una ciudad moderna con tecnología, cultura y tradiciones únicas."
+          },
+          {
+            "name": "Kyoto, Japan",
+            "imageUrl": "kyoto.jpg",
+            "description": "Destino famoso por sus templos, jardines y cultura tradicional."
+          }
+        ]
+      }
+    ],
+    "temples": [
+      {
+        "name": "Angkor Wat, Cambodia",
+        "imageUrl": "angkor.jpg",
+        "description": "Uno de los templos más grandes y famosos del mundo."
+      },
+      {
+        "name": "Taj Mahal, India",
+        "imageUrl": "tajmahal.jpg",
+        "description": "Monumento histórico reconocido por su belleza y arquitectura."
+      }
+    ],
+    "beaches": [
+      {
+        "name": "Bora Bora, French Polynesia",
+        "imageUrl": "borabora.jpg",
+        "description": "Una playa paradisíaca con aguas cristalinas y paisajes hermosos."
+      },
+      {
+        "name": "Copacabana Beach, Brazil",
+        "imageUrl": "copacabana.jpg",
+        "description": "Playa famosa por su ambiente, arena y vista al mar."
+      }
+    ]
+  }
